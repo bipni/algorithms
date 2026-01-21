@@ -1,4 +1,4 @@
-const bubbleSort = (input: number[], order: 'ASC' | 'DESC' = 'ASC'): number[] => {
+export const bubbleSort = (input: number[], order: 'ASC' | 'DESC' = 'ASC'): number[] => {
 	const arr = [...input];
 	const n = arr.length;
 
@@ -24,5 +24,3 @@ const bubbleSort = (input: number[], order: 'ASC' | 'DESC' = 'ASC'): number[] =>
 
 	return arr;
 };
-
-export default bubbleSort;
